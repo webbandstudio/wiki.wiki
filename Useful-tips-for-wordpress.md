@@ -1,5 +1,7 @@
 ## Opportunity to upload and to use SVG-Images
 
+Add this code to function.php:
+
 ~~~~
 function custom_mtypes( $m ){
     $m['svg'] = 'image/svg+xml';
