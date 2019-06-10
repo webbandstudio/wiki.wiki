@@ -19,61 +19,94 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 * [Aircraft scheduling](https://gist.github.com/nickbnf/77dcd76a26c57fa0d005187b6808799e)
 * [Livil Developer Coding Test (Emberjs)](https://drive.google.com/open?id=1x75qu5dLnB_1HDBohGyvEAp8lm3mj5IE)
 
+***
+
 ## Обучение с 10.06.2019.
 
 Для обучения выбраны три основные ресурса:
-Hexlet.io – фокус на обучение программированию, а не знанию конкретной технологии. Довольно сложные задания, но при этом очень действенная методика обучения. Обучение на русском языке.
-FreeCodeCamp.org – фокус на подготовку web-разработчиков. Обширные курсы, подробнейшая теория, практические задания. Обучение на английском зыке. 
-Learn.javascript.ru – учебное пособие, справочник и лучший информационный источник по JavaScript в русскоязычном интернете. 
+* [Hexlet.io](https://hexlet.io) – фокус на обучение программированию, а не знанию конкретной технологии. Довольно сложные задания, но при этом очень действенная методика обучения. Обучение на русском языке.
+* [FreeCodeCamp.org](freecodecamp.org) – фокус на подготовку web-разработчиков. Обширные курсы, подробнейшая теория, практические задания. Обучение на английском зыке. 
+* [Learn.javascript.ru](lear.javascript.ru) – учебное пособие, справочник и лучший информационный источник по JavaScript в русскоязычном интернете. 
 
-Обучение длится 1 месяц с 11 июня 2019 по 11 июля 2019.
-По итогу обучения – выполняется тестовое задание. 
-Обучаемые в соответствии с рекомендуемой программой или с собственным планом изучения программирования изучают web-разработку. Для контроля за выполнением плана обучения, обучаемые ежедневно делают коммиты в GIT репозитории. Ссылки на GIT репозитории предоставляются в компанию сотруднику, курирующему обучение. 
-Рекомендуемая программа обучения.
-Этап первый.
-1.	Основной ресурс изучения технологий – Hexlet.io.
-Профессия Frontend.
-Курсы:
-Жизнь программиста;
-Введение в веб-разработку;
-Основы HTML, CSS и веб-дизайна;
-Введение в программирование;
-Основы командной строки;
-Системы контроля версий (GIT);
-JS: Настройка окружения.
-1.1.	 Дополнительный ресурс для закрепления изученного материала code-basics.ru (суб-ресурс Hexlet.io)
-Курс Javascript.
-Все 77 задач. 
-Рекомендуется делать коммит каждой решеной задачи в свой GIT репозиторий с содержанием условия и собственного решения. 
-2.	Параллельно прохождению пункта номер 1 изучается learn.javascript.ru разделы «Введение» и «Основы Javascript». 
-Этап второй.
-1.	Основной ресурс изучения технологий learn.freecodecamp.org. 
-1.1.	Раздел Responsive Web Design.
-Подразделы: 
-Responsive Web Design Principles
-CSS Flexbox
-CSS Grid
-Если есть необходимость закрепить знания по HTML и CSS изучить подразделы: 
-Basic HTML and HTML5
-Basic CSS
-Applied Visual Design
-Applied Accessibility
-1.2.	Раздел Javascript Algorithms And Data Structures.
-Подразделы:
-ES6
-Regular Expressions
-Debugging
-Basic Data Structures
-Basic Algorithm Scripting
-Object Oriented Programming
-Functional Programming
-Intermediate Algorithm Scripting
-Если есть необходимость закрепить знания по JS изучить подраздел Basic JavaScript.
+### Обучение длится 1 месяц с 11 июня 2019 по 11 июля 2019.
 
-2.	Параллельно прохождению пункта номер 1 изучается learn.javascript.ru разделы «Качество кода» и «Структуры данных», «Замыкания, области видимости», « Методы объектов и контекст вызова», «ООП в прототипном стиле».
+По итогу обучения – выполняется тестовое задание.
+ 
+Обучаемые в соответствии с рекомендуемой программой или с собственным планом изучают web-разработку. Для контроля за выполнением плана обучения, обучаемые ежедневно делают коммиты в GIT репозитории. 
+**Ссылки на GIT репозитории предоставляются в компанию сотруднику, курирующему обучение.** 
 
-Этап третий.
-Выполнение проектных заданий по изученному материалу learn.freecodecamp.org
-Раздел Responsive Web Design, проекты Responsive Web Design Projects.
-Раздел Javascript Algorithms And Data Structures, проекты JavaScript Algorithms and Data Structures Projects.
+## Рекомендуемая программа обучения.
+### Этап первый.
+#### 1.1. Основной ресурс изучения технологий – [Hexlet.io](https://hexlet.io).
+**Профессия Frontend.**
 
+**Курсы:**
+* Жизнь программиста;
+* Введение в веб-разработку;
+* Основы HTML, CSS и веб-дизайна;
+* Введение в программирование;
+* Основы командной строки;
+* Системы контроля версий (GIT);
+* JS: Настройка окружения.
+
+**Дополнительный ресурс для закрепления изученного материала [code-basics.ru](https://code-basics.ru)** _(суб-ресурс [Hexlet.io](https://hexlet.io) )_
+* Курс Javascript. Все 77 задач. 
+***
+**_Рекомендуется делать коммит каждой решеной задачи в свой GIT репозиторий с содержанием условия и собственного решения._** 
+***
+#### 1.2. Параллельно прохождению пункта номер 1.1. изучается [Learn.javascript.ru](lear.javascript.ru) разделы:
+* «Введение»
+*  «Основы Javascript».
+
+###  Этап второй.
+#### 2.1. Основной ресурс изучения технологий [Learn.javascript.ru](lear.javascript.ru). 
+**2.1.1. Раздел Responsive Web Design.**
+
+**Подразделы:**
+
+* Responsive Web Design Principles
+* CSS Flexbox
+* CSS Grid
+ 
+*Если есть необходимость повторить и закрепить знания по HTML и CSS изучить подразделы:*
+* *Basic HTML and HTML5*
+* *Basic CSS*
+* *Applied Visual Design*
+* *Applied Accessibility*
+
+**2.1.2. Раздел Javascript Algorithms And Data Structures.**
+
+**Подразделы:**
+
+* ES6
+* Regular Expressions
+* Debugging
+* Basic Data Structures
+* Basic Algorithm Scripting
+* Object Oriented Programming
+* Functional Programming
+* Intermediate Algorithm Scripting
+
+*Если есть необходимость повторить и закрепить знания по JS - изучите подраздел Basic JavaScript.*
+
+#### 2.2. Параллельно прохождению пункта номер 1 изучается [Learn.javascript.ru](lear.javascript.ru).
+**Разделы**
+* Качество кода
+* Структуры данных
+* Замыкания, области видимости
+* Методы объектов и контекст вызова
+* ООП в прототипном стиле
+
+### Этап третий.
+#### Выполнение проектных заданий по изученному материалу.
+**Основной ресурс [FreeCodeCamp.org](freecodecamp.org).**
+
+**Раздел Responsive Web Design**
+
+**Проекты:**
+* Responsive Web Design Projects.
+
+**Раздел Javascript Algorithms And Data Structures**
+
+**Проекты:**
+* JavaScript Algorithms and Data Structures Projects.
