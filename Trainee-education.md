@@ -49,6 +49,8 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 * Системы контроля версий (GIT);
 * JS: Настройка окружения.
 
+> **Важно!** После курса "Введение в программирование" присутствует блок заданий Испытания. Данный блок обязателен к исполнению!
+
 **Дополнительный ресурс для закрепления изученного материала [code-basics.ru](https://code-basics.ru)** _(суб-ресурс [Hexlet.io](https://hexlet.io) )_
 * Курс Javascript. Все 77 задач. 
 
