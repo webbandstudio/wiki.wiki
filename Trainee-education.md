@@ -54,12 +54,12 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 
 > **_Рекомендуется делать коммит каждой решеной задачи в свой GIT репозиторий с содержанием условия и собственного решения._** 
 
-#### 1.2. Параллельно прохождению пункта номер 1.1. изучается [Learn.javascript.ru](lear.javascript.ru) разделы:
+#### 1.2. Параллельно прохождению пункта номер 1.1. изучается [Learn.javascript.ru](https://learn.javascript.ru) разделы:
 * «Введение»
 *  «Основы Javascript».
 
 ###  Этап второй.
-#### 2.1. Основной ресурс изучения технологий [Learn.javascript.ru](lear.javascript.ru). 
+#### 2.1. Основной ресурс изучения технологий [FreeCodeCamp.org](https://FreeCodeCamp.org). 
 **2.1.1. Раздел Responsive Web Design.**
 
 **Подразделы:**
@@ -89,7 +89,7 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 
 *Если есть необходимость повторить и закрепить знания по JS - изучите подраздел Basic JavaScript.*
 
-#### 2.2. Параллельно прохождению пункта номер 1 изучается [Learn.javascript.ru](lear.javascript.ru).
+#### 2.2. Параллельно прохождению пункта номер 1 изучается [Learn.javascript.ru](https://learn.javascript.ru).
 **Разделы**
 * Качество кода
 * Структуры данных
@@ -99,7 +99,7 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 
 ### Этап третий.
 #### Выполнение проектных заданий по изученному материалу.
-**Основной ресурс [FreeCodeCamp.org](freecodecamp.org).**
+**Основной ресурс [FreeCodeCamp.org](https://FreeCodeCamp.org).**
 
 **Раздел Responsive Web Design**
 
