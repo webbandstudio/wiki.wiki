@@ -67,6 +67,8 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 * Responsive Web Design Principles
 * CSS Flexbox
 * CSS Grid
+
+> **_Для закрепления материала рекомендуется просмотреть видео на русском языке по [CSS Grid](https://www.youtube.com/watch?v=-fDqBEjfzGo) и по [FlexBox](https://www.youtube.com/playlist?list=PLqHlAwsJRxAPs942EdJ1akeWpOg2yatiM)._** 
  
 *Если есть необходимость повторить и закрепить знания по HTML и CSS изучить подразделы:*
 * *Basic HTML and HTML5*
