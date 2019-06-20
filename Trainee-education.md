@@ -62,6 +62,12 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 #### 2.1. Основной ресурс изучения технологий [FreeCodeCamp.org](https://FreeCodeCamp.org). 
 **2.1.1. Раздел Responsive Web Design.**
 
+> *Если есть необходимость повторить и закрепить знания по HTML и CSS изучить подразделы:*
+> * *Basic HTML and HTML5*
+> * *Basic CSS*
+> * *Applied Visual Design*
+> * *Applied Accessibility*
+
 **Подразделы:**
 
 * Responsive Web Design Principles
@@ -70,12 +76,6 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 
 > **_Для закрепления материала рекомендуется просмотреть видео на русском языке по [CSS Grid](https://www.youtube.com/watch?v=-fDqBEjfzGo) и по [FlexBox](https://www.youtube.com/playlist?list=PLqHlAwsJRxAPs942EdJ1akeWpOg2yatiM)._** 
  
-> *Если есть необходимость повторить и закрепить знания по HTML и CSS изучить подразделы:*
-> * *Basic HTML and HTML5*
-> * *Basic CSS*
-> * *Applied Visual Design*
-> * *Applied Accessibility*
-
 **2.1.2. Раздел Javascript Algorithms And Data Structures.**
 
 **Подразделы:**
