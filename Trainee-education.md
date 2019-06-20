@@ -36,8 +36,11 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 **Ссылки на GIT репозитории предоставляются в компанию сотруднику, курирующему обучение.** 
 
 ## Рекомендуемая программа обучения.
+
 ### Этап первый.
+
 #### 1.1. Основной ресурс изучения технологий – [Hexlet.io](https://hexlet.io).
+
 **Профессия Frontend.**
 
 **Курсы: (обтратите внимание на порядок выполнения курсов!)**
@@ -59,7 +62,9 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 *  «Основы Javascript».
 
 ###  Этап второй.
+
 #### 2.1. Основной ресурс изучения технологий [FreeCodeCamp.org](https://FreeCodeCamp.org). 
+
 **2.1.1. Раздел Responsive Web Design.**
 
 > *Если есть необходимость повторить и закрепить знания по HTML и CSS изучить подразделы:*
@@ -69,7 +74,6 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 > * *Applied Accessibility*
 
 **Подразделы:**
-
 * Responsive Web Design Principles
 * CSS Flexbox
 * CSS Grid
@@ -79,7 +83,6 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 **2.1.2. Раздел Javascript Algorithms And Data Structures.**
 
 **Подразделы:**
-
 * ES6
 * Regular Expressions
 * Debugging
@@ -92,6 +95,7 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 > *Если есть необходимость повторить и закрепить знания по JS - изучите подраздел Basic JavaScript.*
 
 #### 2.2. Параллельно прохождению пункта номер 1 изучается [Learn.javascript.ru](https://learn.javascript.ru).
+
 **Разделы**
 * Качество кода
 * Структуры данных
@@ -100,7 +104,9 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 * ООП в прототипном стиле
 
 ### Этап третий.
+
 #### Выполнение проектных заданий по изученному материалу.
+
 **Основной ресурс [FreeCodeCamp.org](https://FreeCodeCamp.org).**
 
 **Раздел Responsive Web Design**
