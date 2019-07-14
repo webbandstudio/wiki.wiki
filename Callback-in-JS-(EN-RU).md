@@ -228,7 +228,7 @@ doHomework('math', function() {
 
 Однако коллбэки не обязательно быть определены при вызове функции. Они могут быть определены и в другом месте кода, например, так:
 
-````Javascript
+```Javascript
 function doHomework(subject, callback) {
   alert(`Starting my ${subject} homework.`);
   callback();
