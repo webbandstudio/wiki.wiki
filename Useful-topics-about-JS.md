@@ -1,4 +1,4 @@
-# JavaScript: What the heck is a Callback?
+# JavaScript: What the heck is a Callback? / Что такое callback-функция в JavaScript?
 _[Topic](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced) of [Brandon Morelli](https://codeburst.io/@bmorelli25) from [Codeburst](https://codeburst.io/)_
 
 Learn and understand the basics of callbacks in just 6 minutes with easy examples.
@@ -132,3 +132,128 @@ T.get('search/tweets', params, function(err, data, response) {
 * There are three parameters in this request: `‘search/tweets’`, which is the route of our request, `params` which are our search parameters, and then an anonymous function which is our callback.
 
 A callback is important here because we need to wait for a response from the server before we can move forward in our code. We don’t know if our API request is going to be successful or not so after sending our parameters to search/tweets via a get request, we wait. Once Twitter responds, our callback function is invoked. Twitter will either send an `err` (error) object or a `response` object back to us. In our callback function we can use an `if()` statement to determine if our request was successful or not, and then act upon the new data accordingly.
+
+
+***
+
+[Перевод](https://ru.hexlet.io/blog/posts/javascript-what-the-heck-is-a-callback) выполнен сообществом [Hexlet](https://ru.hexlet.io)
+
+## Что такое коллбэк?
+**Простыми словами:** коллбэк – это функция, которая должна быть выполнена после того, как другая функция завершила выполнение (отсюда и название: callback – функция обратного вызова).
+
+**Чуть сложнее:** В JavaScript функции – это объекты. Поэтому функции могут принимать другие функции в качестве аргументов, а также функции могут возвращать функции в качестве результата. Функции, которые это умеют, называются **функциями высшего порядка**. А любая функция, которая передается как аргумент, называется **callback-функцией**. Чтобы лучше разобраться, давайте посмотрим на примерах, как это выглядит.
+
+## Зачем нам нужны коллбэки?
+По одной простой причине – JavaScript это событийно-ориентированный язык. Это значит, что вместо того, чтобы ждать ответа для дальнейшего выполнения программы, JavaScript продолжит выполнение, одновременно ожидая других событий. Давайте разберем простой пример:
+
+```Javascript
+function first(){
+  console.log(1);
+}
+function second(){
+  console.log(2);
+}
+first();
+second();
+```
+
+Как вы и ожидаете, функция `first` выполнится первой, а функция `second` после нее, и в консоли будет выведен следующий результат:
+
+```
+// 1
+// 2
+```
+
+Пока что все понятно. Но что если функция `first` содержит некий код, который не может выполниться немедленно? К примеру, запрос к API, где мы отправляем запрос и должны ждать ответа. Чтобы смоделировать такую ситуацию, мы используем функцию `setTimeout`, которая вызывает функцию после заданного временного промежутка. Мы отсрочим выполнение функции на 500 миллисекунд, как будто бы это запрос к некому API. Теперь код будет выглядеть так:
+
+```Javascript
+function first(){
+  // Как будто бы запрос к API
+  setTimeout( function(){
+    console.log(1);
+  }, 500 );
+}
+function second(){
+  console.log(2);
+}
+first();
+second();
+```
+
+Неважно, понимаете ли вы сейчас, как работает `setTimout()`. Основная идея – теперь мы отложили исполнение команды `console.log(1)` на 500 миллисекунд. И что теперь выведет наша программа?
+
+```Javascript
+first();
+second();
+// 2
+// 1
+```
+
+Хотя мы по-прежнему вызываем функцию `first` первой, ее вывод появился вторым, после вывода функции `second`. Но JavaScript не нарушает порядок вызова функций, он просто не дожидается ответа от функции `first`, а сразу двигается дальше – к функции `second`.
+
+Зачем я вам это показал? Чтобы вы понимали, нельзя просто вызывать функции в нужном порядке и надеяться, что они в любом случае выполнятся в том же порядке. Коллбэки же позволяют нам быть уверенными в том, что определенный код не начнет исполнение до того момента, пока другой код не завершит исполнение.
+
+## Создаем коллбэк
+Хватит болтовни, теперь давайте создадим коллбэк.
+
+Во-первых, откройте консоль разработчика в Google Chrome (_Windows: Ctrl + Shift + J_)(_Mac: Cmd + Option + J_) и введите в консоли следующую функцию:
+
+```Javascript
+function doHomework(subject) {
+  alert(`Starting my ${subject} homework.`);
+}
+```
+
+Мы создали функцию `doHomework`. Наша функция принимает одну переменную – название предмета, которым мы будем заниматься. Вызовите функцию, набрав следующий текст в консоли:
+
+```Javascript
+doHomework('math');
+// Выводит алерт: Starting my math homework.
+```
+
+Теперь давайте добавим в определение функции еще один параметр, это и будет наш коллбэк. Затем вызовем ее, определив функцию-callback в качестве аргумента:
+
+```Javascript
+function doHomework(subject, callback) {
+  alert(`Starting my ${subject} homework.`);
+  callback();
+}
+
+doHomework('math', function() {
+  alert('Finished my homework');
+});
+```
+
+Если вы введете этот код в консоли, вы получите два алерта один за другим, в первом будет сообщение о том, что выполнение домашнего задания началось (Starting my math homework.), а во втором – что вы закончили выполнять задание (Finished my homework).
+
+Однако коллбэки не обязательно быть определены при вызове функции. Они могут быть определены и в другом месте кода, например, так:
+
+````Javascript
+function doHomework(subject, callback) {
+  alert(`Starting my ${subject} homework.`);
+  callback();
+}
+function alertFinished(){
+  alert('Finished my homework');
+}
+doHomework('math', alertFinished);
+```
+
+Таким образом, результат выполнения этого кода, такой же, как и в предыдущем примере, однако сам код немного другой. Как вы видите, мы передали функцию `alertFinished` как аргумент в функцию `doHomework` при ее вызове.
+
+## Пример из реальной жизни
+На прошлой неделе я опубликовал статью «Создаем бота для Твиттера в 38 строк кода». Этот код работает благодаря API Твиттера. И когда мы делаем запрос к API, мы должны дождаться ответа до того, как начнем выполнять с этим ответом какие-то действия. Это прекрасный пример того, как в реальной жизни выглядит коллбэк. Вот как выглядит сам запрос:
+
+```Javascript
+T.get('search/tweets', params, function(err, data, response) {
+  if(!err){
+    // Происходит какая-то магия
+  } else {
+    console.log(err);
+  }
+})
+```
+
+`T.get` просто значит, что мы выполняем get запрос к API Твиттера. В запросе три параметра: `'search/tweets'` – это адрес (роут) запроса, `params` – наши параметры поиска и в конце передается анонимная функция-callback.
+
+Коллбэк здесь нужен, потому что нам нужно дождаться ответа от сервера до того, как приступим к дальнейшему выполнению кода. Мы не знаем, успешным будет наш запрос или нет, поэтому после отправки параметров поиска на `search/tweets` через get-запрос, мы просто ждем. Как только Твиттер ответит, выполнится наша callback-функция. Твиттер отправит нам в качестве ответа или объект err (error – ошибка), или объект response. В коллбэке мы можем через if() проверить, был ли запрос успешным или нет, и затем действовать соответственно.
