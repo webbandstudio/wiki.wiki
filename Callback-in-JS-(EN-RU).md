@@ -1,10 +1,11 @@
 # JavaScript: What the heck is a Callback? / Что такое callback-функция в JavaScript?
-_[Topic](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced) of [Brandon Morelli](https://codeburst.io/@bmorelli25) from [Codeburst](https://codeburst.io/)_
+_[Topic](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced) of [Brandon Morelli](https://codeburst.io/@bmorelli25) from [Codeburst.io](https://codeburst.io/)_
 
 Learn and understand the basics of callbacks in just 6 minutes with easy examples.
 
 ## Preface
-> Hey! I’m Brandon. I created codeburst.io and I write JavaScript tutorials and articles to help beginners better understand the inner workings of Web Development. If you have any questions about the article, leave a comment and I’ll get back to you, or find me on twitter @brandonmorelli. Lastly, when you’re ready to really dive into Web Development, Check out the Best Courses for Learning Full Stack Web Development
+> Hey! I’m Brandon. I created [Codeburst.io](https://codeburst.io/) and I write JavaScript tutorials and articles to help beginners better understand the inner workings of Web Development. If you have any questions about the article, leave a comment and I’ll get back to you, or find me on twitter [@brandonmorelli](http://twitter.com/brandonmorelli). Lastly, when you’re ready to really dive into Web Development, Check out the [Best Courses for Learning Full Stack Web Development](https://codeburst.io/best-udemy-courses-for-learning-full-stack-web-development-45e2bd3ec28b)
+
 ## What is a Callback?
 **Simply put:** _A callback is a function that is to be executed **after** another function has finished executing — hence the name ‘call back’._
 
@@ -116,7 +117,7 @@ doHomework('math', alertFinished);
 This result of this example is exactly the same as the previous example, but the setup is a little different. As you can see, we’ve passed the `alertFinished` function definition as an argument during our `doHomework()` function call!
 
 ## A real world example
-Last week I published an article on how to Create a Twitter Bot in 38 lines of code. The only reason the code in that article works is because of Twitters API. When you make requests to an API, you have to wait for the response before you can act on that response. This is a wonderful example of a real-world callback. Here’s what the request looks like:
+Last week I published an article on how to [Create a Twitter Bot in 38 lines of code](https://hackernoon.com/build-a-simple-twitter-bot-with-node-js-in-just-38-lines-of-code-ed92db9eb078). The only reason the code in that article works is because of [Twitters API](https://dev.twitter.com/rest/public). When you make requests to an API, you have to wait for the response before you can act on that response. This is a wonderful example of a real-world callback. Here’s what the request looks like:
 
 ```Javascript
 T.get('search/tweets', params, function(err, data, response) {
