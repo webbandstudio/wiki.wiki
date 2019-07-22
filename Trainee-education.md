@@ -28,7 +28,7 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 * [FreeCodeCamp.org](freecodecamp.org) – фокус на подготовку web-разработчиков. Обширные курсы, подробнейшая теория, практические задания. Обучение на английском зыке. 
 * [Learn.javascript.ru](lear.javascript.ru) – учебное пособие, справочник и лучший информационный источник по JavaScript в русскоязычном интернете. 
 
-### Обучение длится 1 месяц с 11 июня 2019 по 11 июля 2019.
+### Обучение длится 1 месяц с 22 июля 2019 по 22 августа 2019.
 
 По итогу обучения – выполняется тестовое задание.
  
@@ -55,7 +55,7 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 **Дополнительный ресурс для закрепления изученного материала [code-basics.ru](https://code-basics.ru)** _(суб-ресурс [Hexlet.io](https://hexlet.io) )_
 * Курс Javascript. Все 77 задач. 
 
-> **_Рекомендуется делать коммит каждой решеной задачи в свой GIT репозиторий с содержанием условия и собственного решения._** 
+> **_Необходимо делать коммит каждой решеной задачи в свой GIT репозиторий с содержанием условия и собственного решения._** 
 
 #### 1.2. Параллельно прохождению пункта номер 1.1. изучается [Learn.javascript.ru](https://learn.javascript.ru) разделы:
 * «Введение»
@@ -118,3 +118,5 @@ Email for all communications, tasks sent, etc is [trainee@web-band.net](mailto:t
 
 **Проекты:**
 * JavaScript Algorithms and Data Structures Projects.
+
+> **_Необходимо делать коммит каждого выполненого проекта в свой GIT репозиторий с содержанием условия и собственного решения._** 
